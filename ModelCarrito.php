@@ -26,5 +26,13 @@ class ModelCarrito
         session_start();
         return $_SESSION['carrito'];
     }
+
+    public function eliminarProducto($indice)
+    {
+        session_start();
+        if (isset($_SESSION['carrito'][$indice])) {
+            array_splice($_SESSION['carrito'], $indice, 1);
+        }
+    }
 }
 ?>

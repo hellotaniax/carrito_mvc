@@ -92,12 +92,13 @@
                             <th class="text-center px-4 py-4 text-xs font-semibold text-slate-400 uppercase tracking-wider">Cantidad</th>
                             <th class="text-right px-4 py-4 text-xs font-semibold text-slate-400 uppercase tracking-wider">Precio unit.</th>
                             <th class="text-right px-6 py-4 text-xs font-semibold text-slate-400 uppercase tracking-wider">Subtotal</th>
+                    <th class="text-center px-4 py-4 text-xs font-semibold text-slate-400 uppercase tracking-wider">Acciones</th>
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-slate-100">
                         <?php
                             $i = 1;
-                            foreach ($carrito as $p):
+                            foreach ($carrito as $index => $p):
                         ?>
                         <tr class="table-row transition-colors">
                             <td class="px-6 py-4">
@@ -126,6 +127,15 @@
                             </td>
                             <td class="px-6 py-4 text-right">
                                 <span class="font-semibold text-slate-800">$<?= number_format($p->getSubtotal(), 2) ?></span>
+                            </td>
+                            <td class="px-4 py-4 text-center">
+                                <form action="controller.php" method="GET">
+                                    <input type="hidden" name="action" value="eliminar">
+                                    <input type="hidden" name="indice" value="<?= $index ?>">
+                                    <button type="submit" class="inline-flex items-center justify-center gap-2 px-3 py-2 text-xs font-semibold text-white bg-rose-500 hover:bg-rose-600 rounded-lg transition">
+                                        Eliminar
+                                    </button>
+                                </form>
                             </td>
                         </tr>
                         <?php endforeach; ?>

@@ -116,6 +116,7 @@
                     </div>
                 </div>
 
+                <input type="hidden" name="action" value="agregar">
                 <!-- Submit -->
                 <button type="submit" class="btn-primary w-full flex items-center justify-center gap-2 py-3 px-6 text-white text-sm font-semibold rounded-xl mt-2">
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
