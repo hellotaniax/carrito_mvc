@@ -1,0 +1,17 @@
+/* ============================================
+   ESTILOS GLOBALES
+   ============================================ */
+
+@import 'components.css';
+
+body { 
+    font-family: 'Inter', sans-serif; 
+}
+
+/* ============================================
+   UTILIDADES PERSONALIZADAS
+   ============================================ */
+
+.transition-all {
+    transition: all 0.15s ease-in-out;
+}

@@ -1,0 +1,78 @@
+/* ============================================
+   COMPONENTES REUTILIZABLES
+   ============================================ */
+
+/* Card Shadows */
+.card-shadow { 
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08), 0 1px 4px rgba(0,0,0,0.04); 
+}
+
+/* ============================================
+   FORMULARIOS
+   ============================================ */
+
+.input-field {
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #0ea5e9;
+    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.15);
+}
+
+/* ============================================
+   BOTONES
+   ============================================ */
+
+/* Primary Button (Agregar al carrito, Confirmar pedido) */
+.btn-primary {
+    background: linear-gradient(135deg, #0ea5e9 0%, #0369a1 100%);
+    transition: opacity 0.2s, transform 0.1s;
+}
+
+.btn-primary:hover { 
+    opacity: 0.92; 
+}
+
+.btn-primary:active { 
+    transform: scale(0.98); 
+}
+
+/* Secondary Button (Volver, Agregar más) */
+.btn-secondary { 
+    transition: background 0.15s, color 0.15s; 
+}
+
+.btn-secondary:hover { 
+    background: #0ea5e9; 
+    color: white; 
+}
+
+/* ============================================
+   TABLAS
+   ============================================ */
+
+.table-row:hover { 
+    background-color: #f8fafc; 
+}
+
+/* ============================================
+   ENLACES & NAVEGACIÓN
+   ============================================ */
+
+.link-nav {
+    transition: color 0.2s, transform 0.2s;
+}
+
+.link-nav:hover {
+    color: #0284c7;
+}
+
+.link-nav svg {
+    transition: transform 0.2s;
+}
+
+.link-nav:hover svg {
+    transform: translateX(-0.125rem);
+}
